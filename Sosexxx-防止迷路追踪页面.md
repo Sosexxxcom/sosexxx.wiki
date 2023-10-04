@@ -2,7 +2,8 @@ Welcome to the sosexxx wiki!
 
 # 永久玉米：Sosexxx.Top
 # 202309月最新米：
-# # [Sosexxx.top]：二级防屏蔽访问地址：(https://xn--j9s.sosexxx.top/)
+# # [Sosexxx.top]：二级防屏蔽访问地址：(xn--j9s.sosexxx.top)
+# HTTPS（注意加S访问）
 
 # 主地址发布页：Sosexxx1.serv00.net/爱国教育
 # 复制粘贴访问并保存本地收藏！# 推荐
