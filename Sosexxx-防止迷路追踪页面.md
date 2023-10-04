@@ -1,10 +1,11 @@
 Welcome to the sosexxx wiki!
 
 # 永久玉米：Sosexxx.Top
-# 202309月最新米：Sosexxx.top
+# 202309月最新米：
+# # [Sosexxx.top]：二级防屏蔽访问地址：(https://xn--j9s.sosexxx.top/)
 
-# 主地址发布页：Sosexxx1.serv00.net
-# 复制粘贴访问并收藏！# 推荐
+# 主地址发布页：Sosexxx1.serv00.net/爱国教育
+# 复制粘贴访问并保存本地收藏！# 推荐
 
 # 您也可以通过发送任意内容邮件至【Sosexxxcom@Gmail.com】
 ## 以此获取最新实时地址！
